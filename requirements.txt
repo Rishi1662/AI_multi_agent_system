@@ -1,0 +1,6 @@
+google-adk
+google-generativeai
+streamlit
+python-dotenv
+fastapi
+uvicorn
